@@ -1,0 +1,23 @@
+#d {
+  width: 200px;
+  height: 200px;
+  border: 2px solid #333;
+  padding: 10px;
+  background-color: #f0f0f0;
+  overflow: hidden;
+}
+
+#d img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.y{
+  color:rgb(212, 103, 103);
+}
+p{
+  color:rgb(5, 243, 5);
+}
+#f{
+  color: blue;
+}

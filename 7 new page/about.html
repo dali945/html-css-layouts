@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr"
+      crossorigin="anonymous"
+    />
+    <link
+      href="      https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+      rel="stylesheet"
+    />
+     <style>
+      .btn1{
+        border-radius: 100%;
+        color: rgb(7, 7, 7);
+        background-color: rgb(29, 28, 28);
+        position:relative ;
+      }
+      .btn1:hover{
+        background-color: rgb(69, 175, 236);
+      }
+      .ul{
+        position: absolute;
+      }
+      .icon{
+        background-color: rgb(33, 33, 61);
+        border-radius: 100%;
+      }
+      .icon:hover{
+        background-color: rgb(69, 175, 236);
+      }
+     .hover-icon:hover {
+      cursor: pointer;
+      color: rgb(69, 175, 236);
+     }
+     
+    </style>
+  </head>
+  <body>
+    <div class="d-flex">
+
+      <!-- sidebar -->
+        <div style="width: 21%; background-color: rgb(3, 4, 5)">
+
+          <!-- image -->
+          <div class="ml-4 mt-3">
+            <img
+              src="downlod pic .jpg"
+              alt=""
+              style="
+                width: 10vw;
+                height: 10vw;
+                border-radius: 80%;
+                margin-left: 21%;
+                margin-top: 2px;
+              "
+            />
+          </div>
+
+          <!-- name -->
+          <div>
+            <h3 class="" style="color: azure; margin-left: 21%; margin-top: 4%">
+              Alex Smith
+            </h3>
+          </div>
+
+          <!-- icon -->
+          <div class="  p-2" style="color: rgb(244, 246, 247);  margin-top: 9%">
+            <span class="icon m-1 px-2 py-2 " >
+              <i  class="bi bi-twitter-x "></i>
+            </span>
+            <span class="icon m-1 px-2 py-2" >
+              <i class="bi bi-facebook"></i>
+            </span>
+            <span class="icon m-1 px-2 py-2" >
+              <i class="bi bi-instagram"></i>
+            </span>
+            <span class="icon m-1 px-2 py-2" >
+              <i class="bi bi-skype"></i>
+            </span>
+            <span class="icon m-1 px-2 py-2" >
+              <i class="bi bi-whatsapp"></i>
+            </span>
+            
+          </div>
+
+          
+          <!-- link pages -->
+          <div>
+                <!-- home -->
+                <div style="color: azure; margin-top: 12%; margin-left: 7%; font-size: large;">
+                  <a href="index.html" style="text-decoration: none; color: inherit;" >
+                    <i class="bi bi-house-door" style="padding: 4px; color: rgb(69, 175, 236);"></i><span>Home</span>
+                  </a>
+                </div>
+
+                  <!-- About -->
+                  <div style="color: azure; margin-top: 13%; margin-left: 7%; font-size: large;">
+                    <a href="about.html"  style="text-decoration: none; color: inherit;">
+                      <i class="bi bi-person hover-icon" style="padding: 3px"></i> About
+                    </a>
+                  </div>
+
+                  <!-- Resume -->
+                  <div style="color: azure; margin-top: 13%; margin-left: 7%; font-size: large;">
+                    <a href="Resum.html" style="text-decoration: none; color: inherit;" >
+                      <i class="bi bi-file-earmark-text hover-icon"></i> Resume
+                    </a>
+                  </div>
+
+                  <!-- Portfolio -->
+                  <div style="color: azure; margin-top: 13%; margin-left: 7%; font-size: large;">
+                    <a href="Portfolio.html" style="text-decoration: none; color: inherit;" >
+                      <i class="bi bi-images hover-icon" style="padding: 3px"></i> Portfolio
+                    </a>
+                  </div>
+
+                  <!-- Services -->
+                 <div style="color: azure; margin-top: 13%; margin-left: 7%; font-size: large;">
+                   <a href="Services.html"  style="text-decoration: none; color: inherit;">
+                      <i class="bi bi-displayport hover-icon"></i> Services
+                   </a>
+                 </div>
+
+                  <!-- Dropdown -->
+                  <div class="d-flex" style="color: azure; margin-top: 13%; margin-left: 7%; font-size: large;">
+                    <div>
+                      <a href="dropdune.html" style="text-decoration: none; color: inherit;">
+                       <i class="bi bi-menu-button hover-icon" style="padding: 3px"></i> Dropdown
+                      </a>
+                    </div>
+
+                    <!-- menu -->
+                     <div class="dropdown px-4" >
+                        <button  type="button" data-bs-toggle="dropdown" aria-expanded=" false" class="btn1">
+                           <i class="bi bi-chevron-down"></i><!-- This is the menu icon -->
+                        </button>
+                        <ul class="ul dropdown-menu">
+                          <li><a class="dropdown-item" href="#">Dropdown1</a></li>
+                          <li><a class="dropdown-item" href="#">Dropdown2</a></li>
+                          <li><a class="dropdown-item" href="#">Dropdown3</a></li>
+                          <li><a class="dropdown-item" href="#">Dropdown4</a></li>
+                          <li><a class="dropdown-item" href="#">Dropdown5</a></li>
+                        </ul>
+                      </div>
+                      
+                  </div>
+
+                  <!-- Contact -->
+                  <div style="color: azure; margin-top: 13%; margin-left: 7%; font-size: large;">
+                    <a href="contect.html" style="text-decoration: none; color: inherit;">
+                      <i class="bi bi-envelope hover-icon" style="padding: 4px"></i>Contact
+                   </a>
+                </div>
+
+          </div>
+
+        </div>
+
+      <!-- About Page -->
+        <div style="width: 79%; margin-left: 1%">
+
+          <!-- titel&subtitel -->
+          <h1 class="" style="margin-top: 6%">ABOUT</h1>
+          <p class="" style="margin-top: 4%">
+            Lorem ipsum dolor sit amet consectetur, adipisicing elit. Dolorum
+            quidem magnam temporibus nostrum exercitationem veritatis eos qui
+            molestiae, ex iste pariatur cupiditate eum? Ad nemo natus cumque
+            quidem sunt? Tempora eaque cum harum voluptas culpa repellat?
+          </p>
+
+          <!-- image -->
+          <div class="d-flex mt-5">
+
+            <div style="width: 40%;">
+              <img
+                src="downlod pic .jpg"
+                alt="image"
+                style="width: 230%; height: 80%;"
+                
+              />
+            </div>
+
+            <div style=" margin-left: 185px;">
+              <p>UI/UX DESIGNER & WEB DEVELOPER.</p>
+              <p>
+                Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolorum
+                soluta eveniet tempora doloribus est suscipit nesciunt quaerat
+                nemo esse. Ex!
+              </p>
+              <div class="d-flex">
+            <div>
+              <p>
+                <i
+                  class="bi bi-chevron-right"
+                  style="color: rgb(22, 178, 226)"
+                ></i>
+                <b>Birthday: </b> 1 May 1995
+              </p>
+              <p>
+                <i
+                  class="bi bi-chevron-right"
+                  style="color: rgb(22, 178, 226)"
+                ></i>
+                <b>Website: </b> www.example.com
+              </p>
+              <p>
+                <i
+                  class="bi bi-chevron-right"
+                  style="color: rgb(22, 178, 226)"
+                ></i>
+                <b>Phone: </b> +123 456 7890
+              </p>
+              <p>
+                <i
+                  class="bi bi-chevron-right"
+                  style="color: rgb(22, 178, 226)"
+                ></i>
+                <b>City:</b> New York, USA
+              </p>
+            </div>
+
+            <div>
+              <p>
+                <i
+                  class="bi bi-chevron-right"
+                  style="color: rgb(22, 178, 226)"
+                ></i>
+                <b>Age:</b> 30
+              </p>
+              <p>
+                <i
+                  class="bi bi-chevron-right"
+                  style="color: rgb(22, 178, 226)"
+                ></i>
+                <b>Degree: </b> Master
+              </p>
+              <p>
+                <i
+                  class="bi bi-chevron-right"
+                  style="color: rgb(22, 178, 226)"
+                ></i>
+                <b> Email: </b> email@example.com
+              </p>
+              <p>
+                <i
+                  class="bi bi-chevron-right"
+                  style="color: rgb(22, 178, 226)"
+                ></i>
+                <b>Freelance: </b> Available
+              </p>
+            </div>
+          </div>
+           <p>
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Adipisci
+            facilis earum culpa voluptas quas tenetur. Quibusdam nobis minima
+            vitae amet. Lorem ipsum dolor sit amet consectetur, adipisicing
+            elit. At amet fuga hic expedita placeat sunt, iste repellat ad
+            illum, voluptatem distinctio! Nemo exercitationem excepturi
+            consequatur.
+          </p>
+            </div>
+
+          </div>
+
+          <!-- work -->
+          <div class="mt-2 mb-3 d-flex">
+            
+            <!-- 232 -->
+         <div class="d-flex" style="margin-top: 80px;">
+          
+          <div>
+            <i class="bi bi-emoji-smile" style="color: rgb(22, 180, 226); font-size:60px ;"></i>
+          </div>
+
+          <div>
+  
+             <div >
+              <span style="color: black; font-size: 24; font: bolder ;">
+                232
+             </span>
+            </div>
+
+            <div style="color: rgb(172, 171, 171); font-size: medium;"> 
+             Happy Clients consequuntur quae
+            </div>
+
+          </div>
+
+         </div>
+
+            <span style="margin-top: 80px;">
+              <b>
+                <i class="bi bi-journal-richtext" style="color: rgb(22, 180, 226)"></i>
+                332
+              </b>
+              Projects adipisci atque cum quia aut
+            </span>
+
+            <span  style="margin-top: 80px;">
+              <b><i class="bi bi-headset" style="color: rgb(22, 180, 226)"></i>
+                1453
+              </b>
+              Hours Of Support aut commodi quaerat
+            </span>
+
+            <span  style="margin-top: 80px;">
+              <b>
+                <i class="bi bi-people" style="color: rgb(22, 180, 226)"></i>
+                32
+              </b>
+              Haed Workers rerum asperiores dolor
+            </span>
+
+          </div>
+
+          <!-- Skills -->
+          <div class="" style="background-color: rgb(235, 245, 255)">
+            <h2>Skills</h2>
+            <p>
+              Lorem ipsum dolor sit amet consectetur adipisicing elit. A
+              impedit, recusandae odio incidunt quia pariatur.
+            </p>
+
+            <div class="d-flex">
+              <div class="">
+                <p>HTML</p>
+                <p>CSS</p>
+                <p>JAVASCRIPT</p>
+              </div>
+              <div>
+                <p>PHP</p>
+                <p>WORDPRESS/CMS</p>
+                <p>PHOTOSHOP</p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+      
+
+    </div>
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>

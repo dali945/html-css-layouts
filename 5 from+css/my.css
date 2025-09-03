@@ -1,0 +1,30 @@
+#container{
+    width: 300px;
+    height: 150px;
+    background-color: aquamarine;
+    margin-left: 120px;
+}
+header{
+    margin-left:120px ;
+    margin-top: 50px;
+    padding-top: 20px;
+}
+.a{
+    display: grid;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+#name, #pw{
+    border: none;
+    margin-bottom: 2px;
+}
+#name{
+   margin-top: 5px;
+}
+#btn{
+    margin-top: 8px;
+    border: none;
+    box-shadow: 5px #0f0f0c;
+    color: rgb(11, 11, 228);
+    background: #d4e20e;
+}
